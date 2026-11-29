@@ -2,7 +2,7 @@
   "CoolDude2349/Offline-HTML-Games-Pack": {
     "stars": 299,
     "created": "2025-08-07",
-    "forks": 294,
+    "forks": 295,
     "contributors": 4,
     "languages": [
       {
@@ -79,7 +79,7 @@
     "stars": 8721,
     "created": "2011-11-22",
     "forks": 1261,
-    "contributors": 325,
+    "contributors": 326,
     "languages": [
       {
         "name": "JavaScript",
@@ -132,7 +132,7 @@
     ]
   },
   "baibao577/dumbnote-page": {
-    "stars": 77,
+    "stars": 78,
     "created": "2025-06-28",
     "forks": 5,
     "contributors": 1,
@@ -172,7 +172,7 @@
     ]
   },
   "braedonsaunders/codeflow": {
-    "stars": 5514,
+    "stars": 5517,
     "created": "2025-12-16",
     "forks": 829,
     "contributors": 17,
@@ -214,7 +214,7 @@
   "chicogong/html-tools": {
     "stars": 175,
     "created": "2025-12-25",
-    "forks": 74,
+    "forks": 75,
     "contributors": 3,
     "languages": [
       {
@@ -376,30 +376,30 @@
     ]
   },
   "nyblnet/bento": {
-    "stars": 5694,
+    "stars": 5696,
     "created": "2026-07-17",
-    "forks": 395,
+    "forks": 394,
     "contributors": 24,
     "languages": [
       {
         "name": "TypeScript",
-        "pct": 74.2
+        "pct": 71.4
       },
       {
         "name": "JavaScript",
-        "pct": 14.7
+        "pct": 16.1
       },
       {
         "name": "HTML",
-        "pct": 3.8
+        "pct": 5.8
       },
       {
         "name": "CSS",
-        "pct": 2.4
+        "pct": 2.2
       },
       {
         "name": "Kotlin",
-        "pct": 1.6
+        "pct": 1.5
       }
     ]
   },
