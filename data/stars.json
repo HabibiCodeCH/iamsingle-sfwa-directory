@@ -1,8 +1,8 @@
 {
   "CoolDude2349/Offline-HTML-Games-Pack": {
-    "stars": 299,
+    "stars": 303,
     "created": "2025-08-07",
-    "forks": 295,
+    "forks": 296,
     "contributors": 4,
     "languages": [
       {
@@ -64,117 +64,12 @@
     "created": "2026-04-07",
     "forks": 13,
     "contributors": 1,
-    "languages": [
-      {
-        "name": "HTML",
-        "pct": 98.8
-      },
-      {
-        "name": "JavaScript",
-        "pct": 1.2
-      }
-    ]
-  },
-  "TiddlyWiki/TiddlyWiki5": {
-    "stars": 8721,
-    "created": "2011-11-22",
-    "forks": 1261,
-    "contributors": 326,
-    "languages": [
-      {
-        "name": "JavaScript",
-        "pct": 97.1
-      },
-      {
-        "name": "TeX",
-        "pct": 1.2
-      },
-      {
-        "name": "Shell",
-        "pct": 0.8
-      },
-      {
-        "name": "CSS",
-        "pct": 0.6
-      },
-      {
-        "name": "Batchfile",
-        "pct": 0.1
-      }
-    ]
-  },
-  "akanshujamwal/footprint": {
-    "stars": 3,
-    "created": "2026-02-24",
-    "forks": 0,
-    "contributors": 1,
-    "languages": [
-      {
-        "name": "HTML",
-        "pct": 100.0
-      }
-    ]
-  },
-  "akissinger/htpad": {
-    "stars": 4,
-    "created": "2020-05-07",
-    "forks": 1,
-    "contributors": 1,
-    "languages": [
-      {
-        "name": "HTML",
-        "pct": 52.3
-      },
-      {
-        "name": "JavaScript",
-        "pct": 47.7
-      }
-    ]
-  },
-  "baibao577/dumbnote-page": {
-    "stars": 78,
-    "created": "2025-06-28",
-    "forks": 5,
-    "contributors": 1,
-    "languages": [
-      {
-        "name": "HTML",
-        "pct": 99.6
-      },
-      {
-        "name": "CSS",
-        "pct": 0.3
-      },
-      {
-        "name": "JavaScript",
-        "pct": 0.1
-      }
-    ]
-  },
-  "bitrate16/httprd": {
-    "stars": 82,
-    "created": "2022-12-02",
-    "forks": 8,
-    "contributors": 1,
-    "languages": [
-      {
-        "name": "HTML",
-        "pct": 56.7
-      },
-      {
-        "name": "Python",
-        "pct": 42.0
-      },
-      {
-        "name": "Batchfile",
-        "pct": 1.3
-      }
-    ]
+    "languages": []
   },
   "braedonsaunders/codeflow": {
-    "stars": 5517,
+    "stars": 5520,
     "created": "2025-12-16",
-    "forks": 829,
+    "forks": 830,
     "contributors": 17,
     "languages": [
       {
@@ -212,7 +107,7 @@
     ]
   },
   "chicogong/html-tools": {
-    "stars": 175,
+    "stars": 176,
     "created": "2025-12-25",
     "forks": 75,
     "contributors": 3,
@@ -376,18 +271,18 @@
     ]
   },
   "nyblnet/bento": {
-    "stars": 5696,
+    "stars": 5702,
     "created": "2026-07-17",
     "forks": 394,
     "contributors": 24,
     "languages": [
       {
         "name": "TypeScript",
-        "pct": 71.4
+        "pct": 70.8
       },
       {
         "name": "JavaScript",
-        "pct": 16.1
+        "pct": 16.8
       },
       {
         "name": "HTML",
