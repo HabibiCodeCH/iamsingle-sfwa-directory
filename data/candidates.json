@@ -2626,5 +2626,77 @@
     "stars": 1,
     "topic": "single-html-file",
     "discovered": "2026-11-23"
+  },
+  {
+    "repo": "dvynsh3/Student-Catalogue",
+    "name": "Student-Catalogue",
+    "url": "https://dvynsh3.github.io/Student-Catalogue/",
+    "description": "Turn phone photos of student sheets into individual named photo and signature files, offline in your browser",
+    "stars": 1,
+    "topic": "single-file-app",
+    "discovered": "2026-11-30"
+  },
+  {
+    "repo": "zettalabs-nz/field-instruments",
+    "name": "field-instruments",
+    "url": "https://doi.org/10.5281/zenodo.24638441",
+    "description": "Nine ways to look at one volumetric field: a single-file gallery for cube files, opening on the spin density of a T centre in silicon.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-11-30"
+  },
+  {
+    "repo": "ck-x-x/xinliu-bjj",
+    "name": "xinliu-bjj",
+    "url": "https://ck-x-x.github.io/xinliu-bjj/",
+    "description": "\u4e92\u52d5\u7db2\u9801\uff5c\u5df4\u897f\u67d4\u8853\u6230\u8853\u8def\u5f91\u5716\uff1a86 \u9805\u6280\u8853\u3001\u4e94\u5927\u8cfd\u4e8b\u898f\u5247\u67e5\u8a62\uff0c\u4f9d\u898f\u683c\u66f8\u958b\u767c",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-11-30"
+  },
+  {
+    "repo": "HadithCritic/Scribe-Quran-Game",
+    "name": "Scribe-Quran-Game",
+    "url": "https://github.com/HadithCritic/Scribe-Quran-Game",
+    "description": "A quiet, verse-by-verse Quran copying practice game. Self-contained HTML with automatic browser progress saving and no package dependencies.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-11-30"
+  },
+  {
+    "repo": "blackinkvc/moshan-assembly",
+    "name": "moshan-assembly",
+    "url": "https://blackinkvc.github.io/moshan-assembly/",
+    "description": "\u58a8\u5c71 \u00b7 \u88c5\u914d\u53f0\uff1a\u4ece\u4e00\u53e5\u8bdd\u9700\u6c42\u5230\u53ef\u4ea4\u4ed8\u4e2d\u53f0\u7684\u88c5\u914d\u5de5\u5177\uff08\u5355\u6587\u4ef6\u79bb\u7ebf\u5e94\u7528 + \u6570\u636e\u4e0e\u751f\u6210\u811a\u672c\uff09",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-11-30"
+  },
+  {
+    "repo": "hayulong/syb-interactive-classroom",
+    "name": "syb-interactive-classroom",
+    "url": "https://hayulong.github.io/syb-interactive-classroom/",
+    "description": "SYB entrepreneurship training as one offline HTML file: 10-step curriculum, 35-question quiz, DISC 24-item assessment, Super Life-Career Rainbow generator, and a dependency-free PDF/PNG exporter. No build, no CDN.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-11-30"
+  },
+  {
+    "repo": "hyy12345678/qiuqiu-pvz",
+    "name": "qiuqiu-pvz",
+    "url": "https://github.com/hyy12345678/qiuqiu-pvz",
+    "description": "\u7403\u7403\u7684\u690d\u7269\u5927\u6218\u50f5\u5c38 \u00b7 \u7eaf\u524d\u7aef\u540c\u4eba\u590d\u523b\uff1asrc/ \u6a21\u5757\u5316\u6e90\u7801\u7ecf esbuild \u6253\u5305\u6210\u5355\u4e2a\u5b8c\u5168\u79bb\u7ebf HTML\uff0c\u65e0\u5916\u90e8\u8d44\u6e90\u3001\u65e0\u7f51\u7edc\u8bf7\u6c42\uff0c\u53cc\u51fb\u5373\u73a9\u3002Fan project, not affiliated with or endorsed by EA/PopCap.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-11-30"
+  },
+  {
+    "repo": "joenet567/thermo-lookup",
+    "name": "thermo-lookup",
+    "url": "https://github.com/joenet567/thermo-lookup",
+    "description": "Water & Air at 1 atm, a thermophysical property lookup",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-11-30"
   }
 ]
