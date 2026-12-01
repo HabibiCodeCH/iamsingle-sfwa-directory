@@ -1,8 +1,8 @@
 {
   "CoolDude2349/Offline-HTML-Games-Pack": {
-    "stars": 303,
+    "stars": 306,
     "created": "2025-08-07",
-    "forks": 296,
+    "forks": 294,
     "contributors": 4,
     "languages": [
       {
@@ -64,10 +64,115 @@
     "created": "2026-04-07",
     "forks": 13,
     "contributors": 1,
-    "languages": []
+    "languages": [
+      {
+        "name": "HTML",
+        "pct": 98.8
+      },
+      {
+        "name": "JavaScript",
+        "pct": 1.2
+      }
+    ]
+  },
+  "TiddlyWiki/TiddlyWiki5": {
+    "stars": 8722,
+    "created": "2011-11-22",
+    "forks": 1261,
+    "contributors": 326,
+    "languages": [
+      {
+        "name": "JavaScript",
+        "pct": 97.1
+      },
+      {
+        "name": "TeX",
+        "pct": 1.2
+      },
+      {
+        "name": "Shell",
+        "pct": 0.8
+      },
+      {
+        "name": "CSS",
+        "pct": 0.6
+      },
+      {
+        "name": "Batchfile",
+        "pct": 0.1
+      }
+    ]
+  },
+  "akanshujamwal/footprint": {
+    "stars": 3,
+    "created": "2026-02-24",
+    "forks": 0,
+    "contributors": 1,
+    "languages": [
+      {
+        "name": "HTML",
+        "pct": 100.0
+      }
+    ]
+  },
+  "akissinger/htpad": {
+    "stars": 4,
+    "created": "2020-05-07",
+    "forks": 1,
+    "contributors": 1,
+    "languages": [
+      {
+        "name": "HTML",
+        "pct": 52.3
+      },
+      {
+        "name": "JavaScript",
+        "pct": 47.7
+      }
+    ]
+  },
+  "baibao577/dumbnote-page": {
+    "stars": 78,
+    "created": "2025-06-28",
+    "forks": 5,
+    "contributors": 1,
+    "languages": [
+      {
+        "name": "HTML",
+        "pct": 99.6
+      },
+      {
+        "name": "CSS",
+        "pct": 0.3
+      },
+      {
+        "name": "JavaScript",
+        "pct": 0.1
+      }
+    ]
+  },
+  "bitrate16/httprd": {
+    "stars": 82,
+    "created": "2022-12-02",
+    "forks": 8,
+    "contributors": 1,
+    "languages": [
+      {
+        "name": "HTML",
+        "pct": 56.7
+      },
+      {
+        "name": "Python",
+        "pct": 42.0
+      },
+      {
+        "name": "Batchfile",
+        "pct": 1.3
+      }
+    ]
   },
   "braedonsaunders/codeflow": {
-    "stars": 5520,
+    "stars": 5523,
     "created": "2025-12-16",
     "forks": 830,
     "contributors": 17,
@@ -90,11 +195,11 @@
     "languages": [
       {
         "name": "HTML",
-        "pct": 74.5
+        "pct": 75.3
       },
       {
         "name": "JavaScript",
-        "pct": 25.0
+        "pct": 24.3
       },
       {
         "name": "Shell",
@@ -271,30 +376,30 @@
     ]
   },
   "nyblnet/bento": {
-    "stars": 5702,
+    "stars": 5716,
     "created": "2026-07-17",
-    "forks": 394,
+    "forks": 396,
     "contributors": 24,
     "languages": [
       {
         "name": "TypeScript",
-        "pct": 70.8
+        "pct": 71.3
       },
       {
         "name": "JavaScript",
-        "pct": 16.8
+        "pct": 17.3
       },
       {
         "name": "HTML",
-        "pct": 5.8
+        "pct": 5.1
       },
       {
         "name": "CSS",
-        "pct": 2.2
+        "pct": 2.3
       },
       {
         "name": "Kotlin",
-        "pct": 1.5
+        "pct": 1.3
       }
     ]
   },
@@ -306,11 +411,11 @@
     "languages": [
       {
         "name": "HTML",
-        "pct": 81.1
+        "pct": 81.0
       },
       {
         "name": "JavaScript",
-        "pct": 16.9
+        "pct": 17.0
       },
       {
         "name": "CSS",
@@ -318,7 +423,7 @@
       },
       {
         "name": "PowerShell",
-        "pct": 0.9
+        "pct": 0.8
       }
     ]
   },
