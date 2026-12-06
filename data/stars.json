@@ -1,8 +1,8 @@
 {
   "CoolDude2349/Offline-HTML-Games-Pack": {
-    "stars": 310,
+    "stars": 311,
     "created": "2025-08-07",
-    "forks": 301,
+    "forks": 303,
     "contributors": 4,
     "languages": [
       {
@@ -60,7 +60,7 @@
     ]
   },
   "TheJacksonCode/Agent-Architecture": {
-    "stars": 114,
+    "stars": 115,
     "created": "2026-04-07",
     "forks": 13,
     "contributors": 1,
@@ -172,9 +172,9 @@
     ]
   },
   "braedonsaunders/codeflow": {
-    "stars": 5858,
+    "stars": 5892,
     "created": "2025-12-16",
-    "forks": 856,
+    "forks": 861,
     "contributors": 17,
     "languages": [
       {
@@ -376,18 +376,18 @@
     ]
   },
   "nyblnet/bento": {
-    "stars": 5725,
+    "stars": 5728,
     "created": "2026-07-17",
-    "forks": 396,
+    "forks": 397,
     "contributors": 24,
     "languages": [
       {
         "name": "TypeScript",
-        "pct": 71.3
+        "pct": 71.2
       },
       {
         "name": "JavaScript",
-        "pct": 17.3
+        "pct": 17.5
       },
       {
         "name": "HTML",
@@ -395,7 +395,7 @@
       },
       {
         "name": "CSS",
-        "pct": 2.3
+        "pct": 2.2
       },
       {
         "name": "Kotlin",
