@@ -2797,5 +2797,122 @@
     "stars": 0,
     "topic": "single-file-app",
     "discovered": "2026-12-07"
+  },
+  {
+    "repo": "andrewgriffinjr-oss/Bailey-esoteric-astrology-reading",
+    "name": "Bailey-esoteric-astrology-reading",
+    "url": "https://lilfreshcreations.com/Bailey-esoteric-astrology-reading/",
+    "description": "Guided Esoteric Astrology (Alice Bailey / Seven Rays) & Pythagorean/Chaldean Numerology web app \u2014 single-file, mobile-friendly, zero build.",
+    "stars": 1,
+    "topic": "single-file-app",
+    "discovered": "2026-12-14"
+  },
+  {
+    "repo": "ktbabusuppalu/KDHL-DOCTORS-FREE-TREATMENT-Directory-eSanjeevani-and-HUMAN--lIBRARY-1-TO-1-PORTAL-",
+    "name": "KDHL-DOCTORS-FREE-TREATMENT-Directory-eSanjeevani-and-HUMAN--lIBRARY-1-TO-1-PORTAL-",
+    "url": "https://ktbabusuppalu.github.io/KDHL-DOCTORS-FREE-TREATMENT-Directory-eSanjeevani-and-HUMAN--lIBRARY-1-TO-1-PORTAL-/",
+    "description": "A unified, single-file web application combining verified institutional hospital OPD schedules and specialties with the national free e-Sanjeevani telehealth portal, embedded within the KTB Digital Human Library (KDHL) 1 to 1 Discussion portal.  Connect for more Email:- ktbdigitalservices@gmail.com",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-14"
+  },
+  {
+    "repo": "liuxueqi0044/scenario",
+    "name": "scenario",
+    "url": "https://liuxueqi0044.github.io/scenario/",
+    "description": "A 972 KB offline 3D mechanical watch for high-stakes business decisions \u2014 fusing 17 disciplines, deterministic accounting, Bayesian option pricing, and zero-trust AI reasoning.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-14"
+  },
+  {
+    "repo": "kenedyohiri-collab/ATLAS-Workload-Dashboard",
+    "name": "ATLAS-Workload-Dashboard",
+    "url": "https://kenedyohiri-collab.github.io/ATLAS-Workload-Dashboard/",
+    "description": "Single-file triage dashboard for claims adjusters: priority scoring, action queues, a 5-day catch-up planner and offline Outlook email matching.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-14"
+  },
+  {
+    "repo": "LojewskiStudio/iptv-studio-pro",
+    "name": "iptv-studio-pro",
+    "url": "https://lojewskistudio.github.io/iptv-studio-pro/",
+    "description": "Single-file IPTV player for M3U playlists and HLS streams, with country and category browsing, favorites, backup streams, and playback history. No app server required.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-14"
+  },
+  {
+    "repo": "fromyuma712-eng/lexicon",
+    "name": "lexicon",
+    "url": "https://github.com/fromyuma712-eng/lexicon",
+    "description": "\u5358\u4e00HTML\u306e\u82f1\u5358\u8a9e\u5b66\u7fd2\u30a2\u30d7\u30ea\uff08v1 \u516c\u958b\u30d3\u30eb\u30c9\uff09\u3002\u9593\u9694\u53cd\u5fa9\uff08SM-2\u7cfb\uff09\u306b\u3088\u308b\u51fa\u984c\u30015\u30c7\u30c3\u30ad2,679\u8a9e\u3002\u73fe\u884c v2 \u306f lexicon-8ot.pages.dev",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-14"
+  },
+  {
+    "repo": "kenedyohiri-collab/Investara",
+    "name": "Investara",
+    "url": "https://kenedyohiri-collab.github.io/Investara/",
+    "description": "Paycheck, 50-state tax, budgeting and salary-comparison app that runs offline from one HTML file, on desktop or iPhone.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-14"
+  },
+  {
+    "repo": "bbrpbbonus/Product-shelf-life",
+    "name": "Product-shelf-life",
+    "url": "https://github.com/bbrpbbonus/Product-shelf-life",
+    "description": "Zero-dependency offline HTML dashboard for Step 1\u20135 production reporting (Bangkla) \u2014 Streaming XLSX parser, high-DPI Canvas reports, local History, and LINE Auto-Send.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-14"
+  },
+  {
+    "repo": "yasinULLAH/prophet-birth",
+    "name": "prophet-birth",
+    "url": "https://yasinullah.github.io/prophet-birth/",
+    "description": "Offline-first, installable Islamic PWA built around Prophet Muhammad \ufdfa: 50-event Seerah timeline, scholarly birth & passing date opinions, 65 Hadiths, 58 unabridged Adhkar, 340 offline studio male Arabic audio MP3s, Prayer Times, Qibla, Hijri Calendar, Zakat, Tasbih & 99+99 Names in 4 languages.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-14"
+  },
+  {
+    "repo": "vansh10vc/helios-studio",
+    "name": "helios-studio",
+    "url": "https://vansh10vc.github.io/helios-studio/",
+    "description": "Self-contained 3D architectural apartment walkthrough and solar path simulator built with Three.js - live sun azimuth/elevation, room sunlight sampling, and three interior palettes.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-14"
+  },
+  {
+    "repo": "fromyuma712-eng/toukei2-cbt-drill",
+    "name": "toukei2-cbt-drill",
+    "url": "https://github.com/fromyuma712-eng/toukei2-cbt-drill",
+    "description": "\u7d71\u8a08\u691c\u5b9a2\u7d1aCBT\u5bfe\u7b56\u30c9\u30ea\u30eb\u3002\u5168\u554f\u984c\u3092\u30d1\u30e9\u30e1\u30fc\u30bf\u5316\u30c6\u30f3\u30d7\u30ec\u30fc\u30c8\u304b\u3089\u4e71\u6570\u751f\u6210\u3057\u3001\u5206\u5e03\u30b0\u30e9\u30d5\u306fSVG\u3067\u81ea\u4f5c\u3002",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-14"
+  },
+  {
+    "repo": "Cappuccino-san/High-Matter",
+    "name": "High-Matter",
+    "url": "https://github.com/Cappuccino-san/High-Matter",
+    "description": "Single-file HTML5 Canvas arcade typing & code-compilation defense game with 135 missions across 9 languages.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-14"
+  },
+  {
+    "repo": "bumpper/Sortes-Astrampsychi",
+    "name": "Sortes-Astrampsychi",
+    "url": "https://radius.center/sortes-astrampsychi/index.html",
+    "description": "A digital re-creation of the ancient Greek Sortes Astrampsychi oracle: choose one of 92 traditional questions, draw your lot, and read the answer. Single-file HTML with no dependencies, light and dark themes, and a mobile-friendly parchment interface.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-14"
   }
 ]
