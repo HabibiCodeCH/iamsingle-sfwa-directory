@@ -1,6 +1,6 @@
 {
   "CoolDude2349/Offline-HTML-Games-Pack": {
-    "stars": 321,
+    "stars": 320,
     "created": "2025-08-07",
     "forks": 324,
     "contributors": 4,
@@ -78,7 +78,7 @@
   "TiddlyWiki/TiddlyWiki5": {
     "stars": 8723,
     "created": "2011-11-22",
-    "forks": 1265,
+    "forks": 1266,
     "contributors": 326,
     "languages": [
       {
@@ -172,7 +172,7 @@
     ]
   },
   "braedonsaunders/codeflow": {
-    "stars": 5949,
+    "stars": 5951,
     "created": "2025-12-16",
     "forks": 875,
     "contributors": 17,
@@ -207,7 +207,7 @@
       },
       {
         "name": "Shell",
-        "pct": 0.0
+        "pct": 0.1
       }
     ]
   },
@@ -376,10 +376,10 @@
     ]
   },
   "nyblnet/bento": {
-    "stars": 5765,
+    "stars": 5770,
     "created": "2026-07-17",
     "forks": 401,
-    "contributors": 25,
+    "contributors": 26,
     "languages": [
       {
         "name": "TypeScript",
@@ -411,19 +411,19 @@
     "languages": [
       {
         "name": "HTML",
-        "pct": 83.8
+        "pct": 84.7
       },
       {
         "name": "JavaScript",
-        "pct": 14.6
+        "pct": 13.9
       },
       {
         "name": "CSS",
-        "pct": 0.9
+        "pct": 0.8
       },
       {
         "name": "PowerShell",
-        "pct": 0.7
+        "pct": 0.6
       }
     ]
   },
