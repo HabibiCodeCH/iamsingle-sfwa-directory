@@ -1,8 +1,8 @@
 {
   "CoolDude2349/Offline-HTML-Games-Pack": {
-    "stars": 320,
+    "stars": 324,
     "created": "2025-08-07",
-    "forks": 324,
+    "forks": 326,
     "contributors": 4,
     "languages": [
       {
@@ -76,7 +76,7 @@
     ]
   },
   "TiddlyWiki/TiddlyWiki5": {
-    "stars": 8723,
+    "stars": 8724,
     "created": "2011-11-22",
     "forks": 1266,
     "contributors": 326,
@@ -132,7 +132,7 @@
     ]
   },
   "baibao577/dumbnote-page": {
-    "stars": 77,
+    "stars": 76,
     "created": "2025-06-28",
     "forks": 5,
     "contributors": 1,
@@ -172,7 +172,7 @@
     ]
   },
   "braedonsaunders/codeflow": {
-    "stars": 5951,
+    "stars": 5953,
     "created": "2025-12-16",
     "forks": 875,
     "contributors": 17,
@@ -195,15 +195,15 @@
     "languages": [
       {
         "name": "HTML",
-        "pct": 90.8
+        "pct": 90.6
       },
       {
         "name": "JavaScript",
-        "pct": 8.7
+        "pct": 8.9
       },
       {
         "name": "CSS",
-        "pct": 0.5
+        "pct": 0.4
       },
       {
         "name": "Shell",
@@ -212,7 +212,7 @@
     ]
   },
   "chicogong/html-tools": {
-    "stars": 177,
+    "stars": 178,
     "created": "2025-12-25",
     "forks": 78,
     "contributors": 4,
@@ -272,7 +272,7 @@
     ]
   },
   "hypervault/hypervault.github.io": {
-    "stars": 130,
+    "stars": 131,
     "created": "2015-07-21",
     "forks": 15,
     "contributors": 4,
@@ -376,7 +376,7 @@
     ]
   },
   "nyblnet/bento": {
-    "stars": 5770,
+    "stars": 5777,
     "created": "2026-07-17",
     "forks": 401,
     "contributors": 26,
