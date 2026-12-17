@@ -2,7 +2,7 @@
   "CoolDude2349/Offline-HTML-Games-Pack": {
     "stars": 324,
     "created": "2025-08-07",
-    "forks": 327,
+    "forks": 328,
     "contributors": 4,
     "languages": [
       {
@@ -78,7 +78,7 @@
   "TiddlyWiki/TiddlyWiki5": {
     "stars": 8724,
     "created": "2011-11-22",
-    "forks": 1267,
+    "forks": 1268,
     "contributors": 327,
     "languages": [
       {
@@ -172,7 +172,7 @@
     ]
   },
   "braedonsaunders/codeflow": {
-    "stars": 5955,
+    "stars": 5954,
     "created": "2025-12-16",
     "forks": 875,
     "contributors": 17,
@@ -212,14 +212,14 @@
     ]
   },
   "chicogong/html-tools": {
-    "stars": 178,
+    "stars": 177,
     "created": "2025-12-25",
     "forks": 77,
     "contributors": 4,
     "languages": [
       {
         "name": "HTML",
-        "pct": 99.1
+        "pct": 99.0
       },
       {
         "name": "JavaScript",
@@ -376,9 +376,9 @@
     ]
   },
   "nyblnet/bento": {
-    "stars": 5776,
+    "stars": 5780,
     "created": "2026-07-17",
-    "forks": 401,
+    "forks": 402,
     "contributors": 26,
     "languages": [
       {
@@ -428,7 +428,7 @@
     ]
   },
   "pyrate-llama/hermes-ui": {
-    "stars": 206,
+    "stars": 207,
     "created": "2026-04-03",
     "forks": 27,
     "contributors": 2,
