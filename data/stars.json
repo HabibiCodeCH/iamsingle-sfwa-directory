@@ -1,8 +1,8 @@
 {
   "CoolDude2349/Offline-HTML-Games-Pack": {
-    "stars": 325,
+    "stars": 329,
     "created": "2025-08-07",
-    "forks": 328,
+    "forks": 331,
     "contributors": 4,
     "languages": [
       {
@@ -83,7 +83,7 @@
     "languages": [
       {
         "name": "JavaScript",
-        "pct": 97.2
+        "pct": 97.3
       },
       {
         "name": "TeX",
@@ -174,7 +174,7 @@
   "braedonsaunders/codeflow": {
     "stars": 5956,
     "created": "2025-12-16",
-    "forks": 875,
+    "forks": 876,
     "contributors": 17,
     "languages": [
       {
@@ -376,7 +376,7 @@
     ]
   },
   "nyblnet/bento": {
-    "stars": 5779,
+    "stars": 5782,
     "created": "2026-07-17",
     "forks": 403,
     "contributors": 26,
