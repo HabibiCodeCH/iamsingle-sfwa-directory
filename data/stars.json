@@ -1,8 +1,8 @@
 {
   "CoolDude2349/Offline-HTML-Games-Pack": {
-    "stars": 330,
+    "stars": 331,
     "created": "2025-08-07",
-    "forks": 331,
+    "forks": 333,
     "contributors": 4,
     "languages": [
       {
@@ -76,7 +76,7 @@
     ]
   },
   "TiddlyWiki/TiddlyWiki5": {
-    "stars": 8725,
+    "stars": 8723,
     "created": "2011-11-22",
     "forks": 1268,
     "contributors": 327,
@@ -91,7 +91,7 @@
       },
       {
         "name": "Shell",
-        "pct": 0.8
+        "pct": 0.7
       },
       {
         "name": "CSS",
@@ -172,9 +172,9 @@
     ]
   },
   "braedonsaunders/codeflow": {
-    "stars": 5958,
+    "stars": 5962,
     "created": "2025-12-16",
-    "forks": 877,
+    "forks": 876,
     "contributors": 17,
     "languages": [
       {
@@ -376,9 +376,9 @@
     ]
   },
   "nyblnet/bento": {
-    "stars": 5784,
+    "stars": 5787,
     "created": "2026-07-17",
-    "forks": 403,
+    "forks": 404,
     "contributors": 26,
     "languages": [
       {
