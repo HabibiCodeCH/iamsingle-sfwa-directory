@@ -2914,5 +2914,158 @@
     "stars": 0,
     "topic": "single-file-app",
     "discovered": "2026-12-14"
+  },
+  {
+    "repo": "CauseIam1/Polaris-Dashboard",
+    "name": "Polaris-Dashboard",
+    "url": "https://github.com/CauseIam1/Polaris-Dashboard",
+    "description": "Polaris Dashboard is eyes into Polaris' chat, memory, voice synthesis, task execution, and radar/vision telemetry \u2014 the sensor feeds the globe, Polaris keeps overwatch.",
+    "stars": 1,
+    "topic": "single-file-app",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "wxb3037026983-cpu/cadenza-piano",
+    "name": "cadenza-piano",
+    "url": "https://github.com/wxb3037026983-cpu/cadenza-piano",
+    "description": "Cadenza \u00b7 \u5355\u6587\u4ef6\u79bb\u7ebf 3D \u4e09\u89d2\u94a2\u7434\u6a21\u62df\u5668\u2014\u201488 \u952e\u3001\u5b9e\u5f55\u91c7\u6837\u300115 \u9996\u6f14\u594f\u66f2\u76ee\u3001\u4e94\u7ebf\u8c31\u4e0e\u539f\u521b\u594f\u9e23\u66f2\u300a\u6f6e\u6c50\u4e4b\u95f4\u300b\u3002A fully offline 3D piano in one HTML file.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "Kamine-Jf/quiz-practice-web",
+    "name": "quiz-practice-web",
+    "url": "https://kamine-jf.github.io/quiz-practice-web/",
+    "description": "\u5355\u6587\u4ef6\u5237\u9898\u7ec3\u4e60 Web \u5e94\u7528\uff1a\u5185\u7f6e 42 \u9898\u7f51\u7edc\u5de5\u7a0b\u9898\u5e93\uff0c\u652f\u6301\u5bfc\u5165 JSON \u9898\u5e93\u3001\u9519\u9898\u672c\u3001\u5386\u53f2\u8bb0\u5f55\u4e0e\u6574\u5377\u7ec3\u4e60",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "mohammadjavadhn/mindset_1_unit_2_reading",
+    "name": "mindset_1_unit_2_reading",
+    "url": "https://mohammadjavadhn.github.io/mindset_1_unit_2_reading/",
+    "description": "Interactive single-file HTML5 IELTS Reading web app for Mindset for IELTS 1 Unit 2 (\"Bringing the mammoth back to life\") with UK read-aloud, vocabulary glossary, and score reporting.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "maxpetrich1-cell/ClassMixer-beta",
+    "name": "ClassMixer-beta",
+    "url": "https://github.com/maxpetrich1-cell/ClassMixer-beta",
+    "description": "Werkzeug f\u00fcr den Unterricht in einer HTML-Datei: Gruppen, Losen, Timer, Lernziele \u2013 offline, ohne Konto. Legacy, wird nicht mehr weiterentwickelt.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "mohammadjavadhn/speakout-a2plus-vocabulary",
+    "name": "speakout-a2plus-vocabulary",
+    "url": "https://mohammadjavadhn.github.io/speakout-a2plus-vocabulary/",
+    "description": "Interactive, mobile-first HTML5 vocabulary companion for Speakout 3rd Edition (A2+) with 400 cleaned entries, UK/US audio, Persian meanings, irregular participles, sports collocations, and unit quizzes.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "mohammadjavadhn/speakout-a1-vocabulary",
+    "name": "speakout-a1-vocabulary",
+    "url": "https://mohammadjavadhn.github.io/speakout-a1-vocabulary/",
+    "description": "Interactive, mobile-first HTML5 vocabulary companion for Speakout 3rd Edition (A1) with 592 cleaned entries, UK/US audio, Persian meanings, flashcards, practice drills, and unit quizzes.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "jj-grob/apprentice",
+    "name": "apprentice",
+    "url": "https://jj-grob.github.io/apprentice/#example",
+    "description": "Learn anything from the material you already have. Apprentice shapes your manuals, notes and video transcripts around your goal, then guides you one session at a time. Runs in Claude.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "mohammadjavadhn/speakout-b2-vocabulary",
+    "name": "speakout-b2-vocabulary",
+    "url": "https://mohammadjavadhn.github.io/speakout-b2-vocabulary/",
+    "description": "Interactive, mobile-first HTML5 vocabulary companion for Speakout 3rd Edition (B2) with 367 cleaned entries, UK/US audio, Persian meanings, collocations, idioms, phrasal verbs, and unit quizzes.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "Sumanharapanahalli/kaala",
+    "name": "kaala",
+    "url": "https://github.com/Sumanharapanahalli/kaala",
+    "description": "Offline single-file Vedic astrology (Jyotish) day planner. Agent-first: AGENTS.md, llms.txt, docs/rules.json.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "yasinULLAH/URL-Title-Search",
+    "name": "URL-Title-Search",
+    "url": "https://yasinullah.github.io/URL-Title-Search/",
+    "description": "Fast, private in-browser search for Islamic Fatwa Q&A Corpus URLs and page titles by title, domain, folder or URL path. Single-file web app on GitHub Pages.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "mohammadjavadhn/speakout-b1-vocabulary",
+    "name": "speakout-b1-vocabulary",
+    "url": "https://mohammadjavadhn.github.io/speakout-b1-vocabulary/",
+    "description": "Interactive, mobile-first HTML5 vocabulary companion for Speakout 3rd Edition (B1) with all 411 cleaned entries, UK/US audio, Persian meanings, collocation & phrasal verb drills, and unit quizzes.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "betterlife-digital/fire-find-replace",
+    "name": "fire-find-replace",
+    "url": "https://github.com/betterlife-digital/fire-find-replace",
+    "description": "Find and replace text across every file in a folder, right in your browser. Nothing is uploaded.",
+    "stars": 0,
+    "topic": "single-file-app",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "MeisterKleist4r/tetris",
+    "name": "tetris",
+    "url": "https://meisterkleist4r.github.io/tetris/",
+    "description": "Fast-paced Tetris game in a single HTML file, vibecoded in Gemini.",
+    "stars": 0,
+    "topic": "single-html-file",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "MeisterKleist4r/cubepuzzle",
+    "name": "cubepuzzle",
+    "url": "https://meisterkleist4r.github.io/cubepuzzle/",
+    "description": "Rubik's Cube game in a single HTML file, vibecoded in Gemini. Goes from 2x2x2 up to 11x11x11.",
+    "stars": 0,
+    "topic": "single-html-file",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "g-dev-stack/A-Basic-Resume-Builder",
+    "name": "A-Basic-Resume-Builder",
+    "url": "https://github.com/g-dev-stack/A-Basic-Resume-Builder",
+    "description": "Fast, 100% offline, single-file HTML resume, CV & cover letter builder with real multi-page A4/US Letter preview, ATS X-Ray auditing and clean vector PDF export. Zero uploads, zero accounts, zero tracking.",
+    "stars": 0,
+    "topic": "single-html-file",
+    "discovered": "2026-12-21"
+  },
+  {
+    "repo": "MeisterKleist4r/sudoku",
+    "name": "sudoku",
+    "url": "https://meisterkleist4r.github.io/sudoku/",
+    "description": "Sudoku in a single HTML file, vibecoded in Gemini.",
+    "stars": 0,
+    "topic": "single-html-file",
+    "discovered": "2026-12-21"
   }
 ]
