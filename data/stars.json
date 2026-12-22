@@ -1,8 +1,8 @@
 {
   "CoolDude2349/Offline-HTML-Games-Pack": {
-    "stars": 331,
+    "stars": 332,
     "created": "2025-08-07",
-    "forks": 333,
+    "forks": 335,
     "contributors": 4,
     "languages": [
       {
@@ -76,18 +76,18 @@
     ]
   },
   "TiddlyWiki/TiddlyWiki5": {
-    "stars": 8723,
+    "stars": 8724,
     "created": "2011-11-22",
     "forks": 1268,
-    "contributors": 327,
+    "contributors": 328,
     "languages": [
       {
         "name": "JavaScript",
-        "pct": 97.3
+        "pct": 97.4
       },
       {
         "name": "TeX",
-        "pct": 1.2
+        "pct": 1.1
       },
       {
         "name": "Shell",
@@ -95,7 +95,7 @@
       },
       {
         "name": "CSS",
-        "pct": 0.6
+        "pct": 0.5
       },
       {
         "name": "Batchfile",
@@ -172,7 +172,7 @@
     ]
   },
   "braedonsaunders/codeflow": {
-    "stars": 5962,
+    "stars": 5964,
     "created": "2025-12-16",
     "forks": 876,
     "contributors": 17,
@@ -240,7 +240,7 @@
     ]
   },
   "chr15m/minimal-pwa": {
-    "stars": 487,
+    "stars": 486,
     "created": "2025-03-08",
     "forks": 29,
     "contributors": 1,
@@ -376,7 +376,7 @@
     ]
   },
   "nyblnet/bento": {
-    "stars": 5787,
+    "stars": 5795,
     "created": "2026-07-17",
     "forks": 404,
     "contributors": 26,
