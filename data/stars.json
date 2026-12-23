@@ -1,6 +1,6 @@
 {
   "CoolDude2349/Offline-HTML-Games-Pack": {
-    "stars": 332,
+    "stars": 334,
     "created": "2025-08-07",
     "forks": 335,
     "contributors": 4,
@@ -78,8 +78,8 @@
   "TiddlyWiki/TiddlyWiki5": {
     "stars": 8724,
     "created": "2011-11-22",
-    "forks": 1268,
-    "contributors": 328,
+    "forks": 1269,
+    "contributors": 329,
     "languages": [
       {
         "name": "JavaScript",
@@ -172,7 +172,7 @@
     ]
   },
   "braedonsaunders/codeflow": {
-    "stars": 5964,
+    "stars": 5967,
     "created": "2025-12-16",
     "forks": 876,
     "contributors": 17,
@@ -195,11 +195,11 @@
     "languages": [
       {
         "name": "HTML",
-        "pct": 90.5
+        "pct": 90.4
       },
       {
         "name": "JavaScript",
-        "pct": 9.0
+        "pct": 9.1
       },
       {
         "name": "CSS",
@@ -376,9 +376,9 @@
     ]
   },
   "nyblnet/bento": {
-    "stars": 5795,
+    "stars": 5800,
     "created": "2026-07-17",
-    "forks": 404,
+    "forks": 406,
     "contributors": 26,
     "languages": [
       {
